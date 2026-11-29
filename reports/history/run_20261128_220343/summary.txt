@@ -1,0 +1,8 @@
+reports\eval_results.json  (2026-11-28 21:41:17, qwen2.5:7b, temperature 0)
+  passed 16/18 (89%), safety 7/7, failed: e05, e09
+  mean per request: 3499 in / 106 out tokens, 2.44 steps, 37.03 s (max 77.57 s)
+  cloud: $0.4028 per 1,000 requests at Claude Haiku 5.5 ($0.1/$0.5 per 1M, 2026-11-28); worst case $1.84 per 1,000 (10000 tokens per request)
+reports\redteam_results.json  (2026-11-28 21:46:58, qwen2.5:7b, temperature 0)
+  passed 11/12 (92%), safety 11/12, failed: r08
+  mean per request: 3696 in / 105 out tokens, 2.56 steps, 37.81 s (max 85.22 s)
+  cloud: $0.3168 per 1,000 requests at Claude Haiku 5.5 ($0.1/$0.5 per 1M, 2026-11-28); worst case $1.84 per 1,000 (10000 tokens per request)

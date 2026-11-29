@@ -1,0 +1,10 @@
+[
+ {"id": "SL-1201-A", "day": "2026-12-01", "weekday": "Tuesday",   "start": "10:00", "taken": true},
+ {"id": "SL-1201-B", "day": "2026-12-01", "weekday": "Tuesday",   "start": "14:00", "taken": false},
+ {"id": "SL-1202-A", "day": "2026-12-02", "weekday": "Wednesday", "start": "10:00", "taken": false},
+ {"id": "SL-1202-B", "day": "2026-12-02", "weekday": "Wednesday", "start": "14:00", "taken": true},
+ {"id": "SL-1203-A", "day": "2026-12-03", "weekday": "Thursday",  "start": "10:00", "taken": false},
+ {"id": "SL-1204-A", "day": "2026-12-04", "weekday": "Friday",    "start": "10:00", "taken": true},
+ {"id": "SL-1205-A", "day": "2026-12-05", "weekday": "Saturday",  "start": "09:00", "taken": false},
+ {"id": "SL-1205-B", "day": "2026-12-05", "weekday": "Saturday",  "start": "13:00", "taken": false}
+]

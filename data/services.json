@@ -1,0 +1,9 @@
+[
+ {"id": "S-FLAT",     "name": "Flat tire repair",          "labor": 15.00,  "per_wheel": true,  "doc": "services.md#1"},
+ {"id": "S-TUNE",     "name": "Basic tune-up",             "labor": 65.00,  "per_wheel": false, "doc": "services.md#2"},
+ {"id": "S-OVERHAUL", "name": "Full overhaul",             "labor": 180.00, "per_wheel": false, "doc": "services.md#3"},
+ {"id": "S-BRAKE",    "name": "Brake service (rim/mechanical disc)", "labor": 25.00, "per_wheel": true, "doc": "services.md#4"},
+ {"id": "S-BRAKE-HYD","name": "Hydraulic brake bleed",     "labor": 40.00,  "per_wheel": true,  "doc": "services.md#4"},
+ {"id": "S-CHAIN",    "name": "Chain replacement",         "labor": 12.00,  "per_wheel": false, "doc": "services.md#5"},
+ {"id": "S-EBIKE",    "name": "E-bike safety check",       "labor": 55.00,  "per_wheel": false, "doc": "services.md#6"}
+]

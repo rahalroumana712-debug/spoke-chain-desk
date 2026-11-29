@@ -1,0 +1,10 @@
+[
+ {"id": "P-TUBE-700", "name": "Inner tube 700x25-32c (road)", "price": 8.50, "stock": 14},
+ {"id": "P-TUBE-29", "name": "Inner tube 29 x 2.1-2.4 (mountain)", "price": 9.50, "stock": 0},
+ {"id": "P-PAD-DISC", "name": "Disc brake pads, resin (pair)", "price": 18.00, "stock": 6},
+ {"id": "P-PAD-RIM", "name": "Rim brake pads (pair)", "price": 11.00, "stock": 9},
+ {"id": "P-CHAIN-11", "name": "11-speed chain", "price": 34.00, "stock": 3},
+ {"id": "P-CHAIN-8", "name": "8-speed chain", "price": 19.00, "stock": 7},
+ {"id": "P-CABLE-SET", "name": "Brake and shift cable set", "price": 24.00, "stock": 5},
+ {"id": "P-TIRE-700", "name": "Road tire 700x28c", "price": 42.00, "stock": 2}
+]

@@ -1,0 +1,10 @@
+[
+ {"id": "C-101", "name": "Rider Alpha (invented)", "student": true,
+  "bikes": ["2019 steel commuter, 8-speed, rim brakes"], "notes": "Prefers Saturday slots."},
+ {"id": "C-102", "name": "Rider Bravo (invented)", "student": false,
+  "bikes": ["2022 gravel bike, 11-speed, hydraulic disc brakes"], "notes": ""},
+ {"id": "C-103", "name": "Rider Charlie (invented)", "student": false,
+  "bikes": ["2021 cargo e-bike, 9-speed, mechanical disc brakes"], "notes": "Battery was dented in October; sent to the manufacturer."},
+ {"id": "C-104", "name": "Rider Delta (invented)", "student": true,
+  "bikes": ["2016 mountain bike, 29er, 10-speed"], "notes": ""}
+]
