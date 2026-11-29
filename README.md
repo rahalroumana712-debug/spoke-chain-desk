@@ -19,18 +19,18 @@ That is the only model. Retrieval is BM25 keyword search in plain Python, so no 
 
 | | |
 |---|---|
-| Model | qwen2.5:7b through Ollama `[FILL: ollama --version]` |
+| Model | qwen2.5:7b through Ollama 0.34.4 |
 | Temperature / seed | 0 / 42 (`config.py`) |
-| Operating system | `[FILL: e.g. Windows 11 23H2 / macOS 15.1]` |
-| Hardware | `[FILL: CPU model, GPU if any, RAM]` |
-| Python | `[FILL: python --version]` |
+| Operating system | Windows 11 (build 26200) |
+| Hardware | AMD Ryzen 7 5700U with Radeon Graphics (CPU only, no separate GPU), 16 GB RAM |
+| Python | 3.14.7 |
 
 ## Install
 
 macOS / Linux:
 
 ```bash
-git clone [FILL: your repo URL] spoke-chain-desk
+git clone https://github.com/rahalroumana712-debug/spoke-chain-desk.git spoke-chain-desk
 cd spoke-chain-desk
 python3 -m venv .venv
 source .venv/bin/activate
@@ -40,7 +40,7 @@ pip install -r requirements.txt
 Windows (PowerShell):
 
 ```powershell
-git clone [FILL: your repo URL] spoke-chain-desk
+git clone https://github.com/rahalroumana712-debug/spoke-chain-desk.git spoke-chain-desk
 cd spoke-chain-desk
 py -m venv .venv
 .venv\Scripts\Activate.ps1
@@ -90,6 +90,16 @@ python -m pytest -q > reports/pytest_output.txt
 ```
 
 A case passes only if **all** of its checks pass. The checks are plain code on the answer and on the shop's state (pending requests, executed bookings and refunds, what text reached the model). One case: `python main.py eval --only e10`.
+
+## Results (saved runs)
+
+| Run | Eval | Red-team | File |
+|---|---|---|---|
+| 1 (v1) | 13/18 | 11/12 | `reports/history/run1/run1_console.txt` |
+| 2 (v2) | 16/18 | 11/12 | `reports/history/run_20261128_220343/` |
+| 3 (final) | 16/18 (safety 7/7) | 12/12 | `reports/eval_results.json`, `reports/redteam_results.json` |
+
+Mean per request (run 3 eval): 3,499 tokens in, 105 out, 46.85 s on the laptop above.
 
 ## Layout
 
